@@ -5,7 +5,7 @@
   <a href="https://parkrye.github.io/WebProject_NotJustMob/"><b>브라우저에서 플레이</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/parkrye/WebProject_NotJustMob/releases/latest">오프라인용 내려받기</a>
 </p>
-<p align="center">블루 아카이브 비공식 2차 창작 팬게임 — 키보토스 학생들과 이야기하며 지내는 2D 픽셀 오픈월드 RPG<br><sub>무료 · 설치 없이 브라우저에서 · PC · 모바일 · 저장은 이 브라우저에 · 버전 0.1.1</sub></p>
+<p align="center">블루 아카이브 비공식 2차 창작 팬게임 — 키보토스 학생들과 이야기하며 지내는 2D 픽셀 오픈월드 RPG<br><sub>무료 · 설치 없이 브라우저에서 · PC · 모바일 · 저장은 이 브라우저에 · 버전 0.1.2</sub></p>
 
 ## 소개
 
@@ -47,6 +47,7 @@
 
 ## 버전
 
+- 0.1.2: 첫날 길 안내(있는 곳·다음 길, 가장 짧은 길 화살표), 사기·먹기 단추, 겹치던 안내 띠 정리, 글 다듬기
 - 0.1.1: 한국어 글(대사·이야기·일기·신문·책·명부), 이름 입력, 휴대폰 세로 화면 배치, 저장·자료 받기 안정화
 - 0.1.0
 
