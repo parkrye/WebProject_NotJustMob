@@ -1,7 +1,7 @@
 {
  "image": "tiles/props.png",
  "columns": 16,
- "tilecount": 392,
+ "tilecount": 422,
  "props": {
   "f_plant": {
    "kind": "floor",
@@ -135,1205 +135,1265 @@
    "h": 2,
    "tile": 36
   },
-  "c_teaparty": {
+  "f_piano": {
    "kind": "floor",
    "w": 2,
-   "h": 1,
+   "h": 2,
    "tile": 38
   },
-  "c_sisterhood": {
-   "kind": "floor",
-   "w": 1,
-   "h": 2,
-   "tile": 40
-  },
-  "c_remedial": {
+  "f_fireplace": {
    "kind": "floor",
    "w": 2,
-   "h": 1,
+   "h": 2,
    "tile": 42
   },
-  "c_hospitaller": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 44
-  },
-  "c_justice": {
+  "f_armchair": {
    "kind": "floor",
    "w": 1,
    "h": 2,
    "tile": 46
   },
-  "c_bookclub": {
+  "f_kotatsu": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 48
   },
-  "c_vigilante": {
+  "f_grandclock": {
    "kind": "floor",
    "w": 1,
-   "h": 2,
+   "h": 3,
    "tile": 50
   },
-  "c_sweets": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 52
-  },
-  "c_fuuki": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 54
-  },
-  "c_handyman": {
+  "f_bonsai": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 56
+   "tile": 53
   },
-  "c_gourmet": {
+  "f_chabudai": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 58
+   "tile": 55
   },
-  "c_pandemonium": {
+  "f_byobu": {
    "kind": "floor",
-   "w": 1,
+   "w": 2,
    "h": 2,
-   "tile": 60
+   "tile": 57
   },
-  "c_emergency": {
+  "f_carpet": {
+   "kind": "rug",
+   "w": 3,
+   "h": 2,
+   "tile": 61
+  },
+  "f_painting": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 67
+  },
+  "c_teaparty": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 62
-  },
-  "c_lunch": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 64
-  },
-  "c_sparkle": {
-   "kind": "floor",
-   "w": 1,
-   "h": 2,
-   "tile": 66
-  },
-  "c_onsen": {
-   "kind": "floor",
-   "w": 1,
-   "h": 2,
    "tile": 68
   },
-  "c_seminar": {
+  "c_sisterhood": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 70
+  },
+  "c_remedial": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 70
-  },
-  "c_gamedev": {
-   "kind": "floor",
-   "w": 1,
-   "h": 2,
    "tile": 72
   },
-  "c_sptf": {
+  "c_hospitaller": {
    "kind": "floor",
-   "w": 1,
-   "h": 2,
+   "w": 2,
+   "h": 1,
    "tile": 74
   },
-  "c_veritas": {
+  "c_justice": {
    "kind": "floor",
    "w": 1,
    "h": 2,
    "tile": 76
   },
-  "c_cnc": {
+  "c_bookclub": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 78
   },
-  "c_engineer": {
+  "c_vigilante": {
    "kind": "floor",
-   "w": 2,
-   "h": 1,
+   "w": 1,
+   "h": 2,
    "tile": 80
   },
-  "c_training": {
+  "c_sweets": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 82
   },
-  "c_countermeasure": {
+  "c_fuuki": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 84
   },
-  "c_ninjutsu": {
+  "c_gourmet": {
    "kind": "floor",
-   "w": 1,
-   "h": 2,
+   "w": 2,
+   "h": 1,
    "tile": 86
   },
-  "c_onmyobu": {
+  "c_emergency": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 88
   },
-  "c_shugyo": {
-   "kind": "floor",
-   "w": 1,
-   "h": 2,
-   "tile": 90
-  },
-  "c_hyakka": {
+  "c_lunch": {
    "kind": "floor",
    "w": 2,
    "h": 1,
+   "tile": 90
+  },
+  "c_sparkle": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
    "tile": 92
   },
-  "c_matsuri": {
+  "c_onsen": {
    "kind": "floor",
    "w": 1,
    "h": 2,
    "tile": 94
   },
-  "c_endan": {
+  "c_seminar": {
    "kind": "floor",
-   "w": 1,
-   "h": 2,
+   "w": 2,
+   "h": 1,
    "tile": 96
   },
-  "c_plum": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 98
-  },
-  "c_xuanlong": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 100
-  },
-  "c_xuanwu": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 102
-  },
-  "c_secretariat": {
+  "c_gamedev": {
    "kind": "floor",
    "w": 1,
    "h": 2,
+   "tile": 98
+  },
+  "c_sptf": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 100
+  },
+  "c_veritas": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 102
+  },
+  "c_cnc": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
    "tile": 104
   },
-  "c_class227": {
+  "c_engineer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 106
   },
-  "c_labor": {
+  "c_training": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 108
   },
-  "c_liberation": {
+  "c_ninjutsu": {
    "kind": "floor",
-   "w": 2,
-   "h": 1,
+   "w": 1,
+   "h": 2,
    "tile": 110
   },
-  "c_security": {
+  "c_onmyobu": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 112
   },
-  "c_safety": {
+  "c_shugyo": {
    "kind": "floor",
-   "w": 2,
-   "h": 1,
+   "w": 1,
+   "h": 2,
    "tile": 114
   },
-  "c_ariussquad": {
+  "c_hyakka": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 116
   },
-  "c_rabbit": {
+  "c_matsuri": {
    "kind": "floor",
    "w": 1,
    "h": 2,
    "tile": 118
   },
-  "c_ccc": {
+  "c_endan": {
    "kind": "floor",
    "w": 1,
    "h": 2,
    "tile": 120
   },
-  "c_freight": {
+  "c_plum": {
    "kind": "floor",
    "w": 2,
    "h": 1,
    "tile": 122
   },
+  "c_xuanlong": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 124
+  },
+  "c_xuanwu": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 126
+  },
+  "c_class227": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 128
+  },
+  "c_labor": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 130
+  },
+  "c_liberation": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 132
+  },
+  "c_security": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 134
+  },
+  "c_safety": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 136
+  },
+  "c_ariussquad": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 138
+  },
+  "c_ccc": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 140
+  },
+  "c_freight": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 142
+  },
   "r_teaparty": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 124
+   "tile": 144
   },
   "r_sisterhood": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 125
-  },
-  "r_remedial": {
-   "kind": "floor",
-   "w": 1,
-   "h": 1,
-   "tile": 126
+   "tile": 145
   },
   "r_hospitaller": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 127
-  },
-  "r_justice": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 128
+   "tile": 146
   },
   "r_bookclub": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 129
+   "tile": 147
   },
   "r_vigilante": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 130
+   "tile": 148
   },
   "r_sweets": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 131
+   "tile": 149
   },
   "r_fuuki": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 132
+   "tile": 150
   },
   "r_handyman": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 133
+   "tile": 151
   },
   "r_gourmet": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 134
-  },
-  "r_pandemonium": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 135
+   "tile": 152
   },
   "r_emergency": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 136
+   "tile": 153
   },
   "r_lunch": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 137
+   "tile": 154
   },
   "r_sparkle": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 138
+   "tile": 155
   },
   "r_onsen": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 139
+   "tile": 156
   },
   "r_seminar": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 140
+   "tile": 157
   },
   "r_gamedev": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 141
+   "tile": 158
   },
   "r_sptf": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 142
+   "tile": 159
   },
   "r_veritas": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 143
+   "tile": 160
   },
   "r_cnc": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 144
+   "tile": 161
   },
   "r_engineer": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 145
+   "tile": 162
   },
   "r_training": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 146
-  },
-  "r_countermeasure": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 147
+   "tile": 163
   },
   "r_ninjutsu": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 148
+   "tile": 164
   },
   "r_onmyobu": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 149
+   "tile": 165
   },
   "r_shugyo": {
    "kind": "rug",
    "w": 1,
    "h": 1,
-   "tile": 150
+   "tile": 166
   },
   "r_hyakka": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 151
+   "tile": 167
   },
   "r_matsuri": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 152
+   "tile": 168
   },
   "r_endan": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 153
+   "tile": 169
   },
   "r_plum": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 154
+   "tile": 170
   },
   "r_xuanlong": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 155
+   "tile": 171
   },
   "r_xuanwu": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 156
-  },
-  "r_secretariat": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 157
+   "tile": 172
   },
   "r_class227": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 158
+   "tile": 173
   },
   "r_labor": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 159
+   "tile": 174
   },
   "r_liberation": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 160
+   "tile": 175
   },
   "r_security": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 162
+   "tile": 177
   },
   "r_safety": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 163
-  },
-  "r_ariussquad": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 164
-  },
-  "r_rabbit": {
-   "kind": "floor",
-   "w": 1,
-   "h": 1,
-   "tile": 165
+   "tile": 178
   },
   "r_ccc": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 166
+   "tile": 179
   },
   "r_freight": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 167
+   "tile": 180
   },
   "v_abydos": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 168
+   "tile": 181
   },
   "v_gehenna": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 172
+   "tile": 185
   },
   "v_trinity": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 174
+   "tile": 187
   },
   "v_millennium": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 178
+   "tile": 191
   },
   "v_hyakkiyako": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 182
+   "tile": 195
   },
   "v_shanhaijing": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 186
-  },
-  "v_redwinter": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 188
+   "tile": 199
   },
   "v_valkyrie": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 190
+   "tile": 201
   },
   "v_srt": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 192
+   "tile": 203
   },
   "v_arius": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 196
+   "tile": 207
   },
   "s_abydos": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 198
-  },
-  "s_gehenna": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 199
+   "tile": 209
   },
   "s_trinity": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 200
+   "tile": 210
   },
   "s_millennium": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 201
+   "tile": 211
   },
   "s_hyakkiyako": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 202
+   "tile": 212
   },
   "s_shanhaijing": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 203
+   "tile": 213
   },
   "s_redwinter": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 204
+   "tile": 214
   },
   "s_valkyrie": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 205
+   "tile": 215
   },
   "s_srt": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 206
+   "tile": 216
   },
   "s_arius": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 207
+   "tile": 217
   },
   "g_du_force": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 208
+   "tile": 218
   },
   "g_du_talk": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 210
+   "tile": 220
   },
   "g_du_hand": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 214
+   "tile": 224
   },
   "g_abydos_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 216
+   "tile": 226
   },
   "g_abydos_talk": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 218
+   "tile": 228
   },
   "g_abydos_hand": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 220
+   "tile": 230
   },
   "g_gehenna_force": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 222
+   "tile": 232
   },
   "g_gehenna_talk": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 224
+   "tile": 234
   },
   "g_gehenna_hand": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 226
+   "tile": 236
   },
   "g_trinity_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 230
+   "tile": 240
   },
   "g_trinity_talk": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 232
+   "tile": 242
   },
   "g_trinity_hand": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 234
+   "tile": 244
   },
   "g_millennium_force": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 236
+   "tile": 246
   },
   "g_millennium_talk": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 237
+   "tile": 247
   },
   "g_millennium_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 239
+   "tile": 249
   },
   "g_hyakkiyako_force": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 241
+   "tile": 251
   },
   "g_hyakkiyako_talk": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 243
+   "tile": 253
   },
   "g_hyakkiyako_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 244
+   "tile": 254
   },
   "g_shanhaijing_force": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 246
+   "tile": 256
   },
   "g_shanhaijing_talk": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 248
+   "tile": 258
   },
   "g_shanhaijing_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 252
+   "tile": 262
   },
   "g_redwinter_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 254
+   "tile": 264
   },
   "g_redwinter_talk": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 256
+   "tile": 266
   },
   "g_redwinter_hand": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 258
+   "tile": 268
   },
   "g_valkyrie_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 260
-  },
-  "g_valkyrie_talk": {
-   "kind": "floor",
-   "w": 2,
-   "h": 1,
-   "tile": 262
+   "tile": 270
   },
   "g_valkyrie_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 264
+   "tile": 272
   },
   "g_srt_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 266
+   "tile": 274
   },
   "g_srt_talk": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 268
+   "tile": 276
   },
   "g_srt_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 272
+   "tile": 280
   },
   "g_arius_force": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 274
+   "tile": 282
   },
   "g_arius_talk": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 276
+   "tile": 284
   },
   "g_arius_hand": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 278
+   "tile": 286
   },
   "e_du_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 280
+   "tile": 288
   },
   "e_du_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 282
+   "tile": 290
   },
   "e_du_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 284
+   "tile": 292
   },
   "e_du_winter": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 286
+   "tile": 294
   },
   "e_abydos_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 288
+   "tile": 296
   },
   "e_abydos_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 290
+   "tile": 298
   },
   "e_abydos_autumn": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 292
+   "tile": 300
   },
   "e_abydos_winter": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 294
+   "tile": 302
   },
   "e_gehenna_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 296
+   "tile": 304
   },
   "e_gehenna_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 298
+   "tile": 306
   },
   "e_gehenna_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 300
+   "tile": 308
   },
   "e_gehenna_winter": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 302
+   "tile": 310
   },
   "e_trinity_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 304
+   "tile": 312
   },
   "e_trinity_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 306
+   "tile": 314
   },
   "e_trinity_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 308
+   "tile": 316
   },
   "e_trinity_winter": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 310
+   "tile": 318
   },
   "e_millennium_spring": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 314
+   "tile": 322
   },
   "e_millennium_summer": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 316
+   "tile": 324
   },
   "e_millennium_autumn": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 318
+   "tile": 326
   },
   "e_millennium_winter": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 320
+   "tile": 328
   },
   "e_hyakkiyako_spring": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 324
+   "tile": 332
   },
   "e_hyakkiyako_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 328
+   "tile": 336
   },
   "e_hyakkiyako_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 330
+   "tile": 338
   },
   "e_hyakkiyako_winter": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 332
+   "tile": 340
   },
   "e_shanhaijing_spring": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 334
+   "tile": 342
   },
   "e_shanhaijing_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 335
+   "tile": 343
   },
   "e_shanhaijing_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 337
+   "tile": 345
   },
   "e_shanhaijing_winter": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 339
+   "tile": 347
   },
   "e_redwinter_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 341
+   "tile": 349
   },
   "e_redwinter_summer": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 343
+   "tile": 351
   },
   "e_redwinter_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 347
+   "tile": 355
   },
   "e_redwinter_winter": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 349
+   "tile": 357
   },
   "e_valkyrie_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 351
+   "tile": 359
   },
   "e_valkyrie_summer": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 353
+   "tile": 361
   },
   "e_valkyrie_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 354
+   "tile": 362
   },
   "e_valkyrie_winter": {
    "kind": "floor",
    "w": 1,
    "h": 2,
-   "tile": 356
+   "tile": 364
   },
   "e_srt_spring": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 358
+   "tile": 366
   },
   "e_srt_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 360
+   "tile": 368
   },
   "e_srt_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 362
+   "tile": 370
   },
   "e_srt_winter": {
    "kind": "floor",
    "w": 2,
    "h": 2,
-   "tile": 364
+   "tile": 372
   },
   "e_arius_spring": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 368
+   "tile": 376
   },
   "e_arius_summer": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 369
+   "tile": 377
   },
   "e_arius_autumn": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 371
+   "tile": 379
   },
   "e_arius_winter": {
    "kind": "floor",
    "w": 2,
    "h": 1,
-   "tile": 373
+   "tile": 381
   },
   "q_boxes": {
    "kind": "rug",
    "w": 1,
    "h": 1,
-   "tile": 375
+   "tile": 383
   },
   "q_bag": {
    "kind": "rug",
    "w": 1,
    "h": 1,
-   "tile": 376
+   "tile": 384
   },
   "q_flyer": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 377
+   "tile": 385
   },
   "q_laundry": {
    "kind": "rug",
    "w": 1,
    "h": 1,
-   "tile": 378
+   "tile": 386
   },
   "q_crumbs": {
    "kind": "rug",
    "w": 1,
    "h": 1,
-   "tile": 379
-  },
-  "d_abydos_wall": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 380
+   "tile": 387
   },
   "d_abydos_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 381
-  },
-  "d_gehenna_wall": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 382
+   "tile": 388
   },
   "d_gehenna_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 383
-  },
-  "d_arius_wall": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 384
+   "tile": 389
   },
   "d_arius_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 385
+   "tile": 390
   },
   "d_trinity_wall": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 386
+   "tile": 391
   },
   "d_trinity_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 387
+   "tile": 392
   },
   "d_valkyrie_wall": {
    "kind": "wall",
    "w": 1,
    "h": 1,
-   "tile": 388
+   "tile": 393
   },
   "d_valkyrie_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 389
-  },
-  "d_srt_wall": {
-   "kind": "wall",
-   "w": 1,
-   "h": 1,
-   "tile": 390
+   "tile": 394
   },
   "d_srt_floor": {
    "kind": "floor",
    "w": 1,
    "h": 1,
-   "tile": 391
+   "tile": 395
+  },
+  "c_handyman": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 396
+  },
+  "c_pandemonium": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 398
+  },
+  "c_countermeasure": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 400
+  },
+  "c_secretariat": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 402
+  },
+  "c_rabbit": {
+   "kind": "floor",
+   "w": 1,
+   "h": 2,
+   "tile": 404
+  },
+  "r_remedial": {
+   "kind": "floor",
+   "w": 1,
+   "h": 1,
+   "tile": 406
+  },
+  "r_justice": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 407
+  },
+  "r_pandemonium": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 408
+  },
+  "r_countermeasure": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 409
+  },
+  "r_secretariat": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 410
+  },
+  "r_ariussquad": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 411
+  },
+  "r_rabbit": {
+   "kind": "floor",
+   "w": 1,
+   "h": 1,
+   "tile": 412
+  },
+  "v_redwinter": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 413
+  },
+  "s_gehenna": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 415
+  },
+  "g_valkyrie_talk": {
+   "kind": "floor",
+   "w": 2,
+   "h": 1,
+   "tile": 416
+  },
+  "d_abydos_wall": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 418
+  },
+  "d_gehenna_wall": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 419
+  },
+  "d_arius_wall": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 420
+  },
+  "d_srt_wall": {
+   "kind": "wall",
+   "w": 1,
+   "h": 1,
+   "tile": 421
   }
  }
 }
